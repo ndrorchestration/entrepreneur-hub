@@ -2,7 +2,7 @@
 
 > AI governance template and commercialization track for builders. Project-defined governance mappings and template claims require evidence appropriate to the specific artifact.
 
-[![DGAF Pattern Mapping](https://img.shields.io/badge/DGAF-Pattern%20Mapped-6a0dad)](https://github.com/ndrorchestration/DGAF-Framework)
+[![AGO Pattern Mapping](https://img.shields.io/badge/AGO-Pattern%20Mapped-6a0dad)](https://github.com/ndrorchestration/Agentic-Governance-Orchestrator)
 [![Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
 [![NIST AI RMF](https://img.shields.io/badge/NIST-AI%20RMF%20Mapped-green)](docs/ENTREPRENEUR_PATTERNS.md)
 [![Project Registry](https://img.shields.io/badge/Project-Registry%20Tracked-purple)](governance/SWEEP_LOG.md)
@@ -10,7 +10,7 @@
 
 Historical project architecture uses **Amethyst** for an architecture/QA role and **COLLEEN** for registry/continuity terminology. These names describe project-local workflow lineage; they do not confer autonomous authority, certification, compliance, or evidence status.
 
-**Evidence boundary:** DGAF references, NIST AI RMF mappings, “audit-ready” language, and template quality claims describe project mappings/design intent unless the specific artifact has reproducible evidence demonstrating the applicable requirement.
+**Evidence boundary:** AGO references, NIST AI RMF mappings, “audit-ready” language, and template quality claims describe project mappings/design intent unless the specific artifact has reproducible evidence demonstrating the applicable requirement.
 
 ---
 
@@ -22,7 +22,7 @@ The proposed package includes:
 - AI governance specification for the customer's product
 - Risk register initialized with the customer's use cases
 - Evaluation checklist mapped to the deployment context
-- DGAF pattern mapping where applicable
+- AGO pattern mapping where applicable
 - 1hr async consultation — written responses to architecture/compliance questions
 
 → **[Open a consulting inquiry](https://github.com/ndrorchestration/entrepreneur-hub/issues/new?template=template-request.md)** or contact via [LinkedIn](https://www.linkedin.com/in/andrewhensel)
@@ -55,22 +55,22 @@ Historical Needle analytics remain historical unless independently re-establishe
 | Tier | What | Price | How |
 |---|---|---|---|
 | 🆓 Free | Core governance templates on Needle | $0 | [Needle marketplace](https://needle.app) |
-| 💎 Pro | 5-template bundle + JSON/YAML specs + DGAF pattern maps | $29–49 | Gumroad *(coming soon)* |
+| 💎 Pro | 5-template bundle + JSON/YAML specs + AGO pattern maps | $29–49 | Gumroad *(coming soon)* |
 | 🏢 **Enterprise Starter** | **Governance Starter Pack + 1hr async consult** | **$199** | **[Inquiry →](https://github.com/ndrorchestration/entrepreneur-hub/issues/new?template=template-request.md)** |
 | 🔄 Retainer | Monthly SWEEP + pattern updates + governance drift monitoring | $500–1,500/mo | Direct only |
-| ⚖️ Licensing | DGAF-Framework white-label rights | Custom | Enterprise only |
+| ⚖️ Licensing | AGO white-label rights | Custom | Enterprise only |
 
 Pricing is a project/business plan and does not imply that any listed service constitutes third-party certification.
 
 ## Project Governance Mapping
 
-This repository is associated with the project-local Pattern [P-34: Entrepreneur Hub Flywheel](https://github.com/ndrorchestration/DGAF-Framework/blob/main/docs/patterns/P-34-ENTREPRENEUR-HUB-FLYWHEEL.md).
+This repository is associated with the project-local Pattern [P-34: Entrepreneur Hub Flywheel](https://github.com/ndrorchestration/Agentic-Governance-Orchestrator/blob/main/docs/patterns/P-34-ENTREPRENEUR-HUB-FLYWHEEL.md).
 
 - `governance/SWEEP_LOG.md` records project registry/continuity activity
 - **Amethyst** and **COLLEEN** labels are retained as historical/project-local architecture terminology, not independent authorities
 - Artifacts are versioned and traceable to project policy where implemented
 - Phase 0 closed June 25, 2026; Phase 1 status should be checked against the current roadmap and repository state
-- Relationship to DGAF does not transfer scientific evidence, authorization, validation, or certification from DGAF into this repository or its customer deliverables
+- Relationship to AGO does not transfer scientific evidence, authorization, validation, or certification from AGO into this repository or its customer deliverables
 
 ## Evidence Standard
 
